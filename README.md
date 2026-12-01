@@ -1,5 +1,5 @@
 [![CI](https://github.com/DannyBattison/tailor/actions/workflows/ci.yml/badge.svg)](https://github.com/DannyBattison/tailor/actions/workflows/ci.yml)
-[![Buy me a coffee](https://img.shields.io/badge/buy%20me%20a%20coffee-%E2%98%95-yellow)](https://buymeacoffee.com/dannybattison)
+[![Buy me a coffee](https://img.shields.io/badge/buy%20me%20a%20coffee-%E2%98%95-yellow)](https://buymeacoffee.com/capnhammered)
 
 # Tailor
 
